@@ -1,0 +1,5 @@
+{
+  "name": "Korean Stock Day Trading Assistant",
+  "description": "An AI-powered dashboard that identifies and suggests short-term day trading strategies for the Korean stock market, providing daily stock picks with target buy and sell prices.",
+  "requestFramePermissions": []
+}
